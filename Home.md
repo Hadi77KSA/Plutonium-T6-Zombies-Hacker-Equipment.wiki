@@ -8,9 +8,8 @@ In order to add the Hacker equipment to a map in a location of your choosing, yo
 ```
 {
 "classname" "trigger_use"
+"model" "*1"
 "origin" "0 0 0"
-"radius" "64"
-"height" "64"
 "targetname" "zombie_equipment_upgrade"
 "zombie_equipment_upgrade" "equip_hacker_zm"
 "target" "mdl_hacker_1"
